@@ -1,0 +1,139 @@
+/* Eco Tech Section Styles */
+
+.eco-tech {
+  padding: var(--space-24) 0;
+  background-color: var(--color-background);
+}
+
+.eco-tech__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  margin-bottom: var(--space-16);
+}
+
+.eco-tech__left {
+  text-align: center;
+}
+
+.eco-tech__title {
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+/* Divider */
+.eco-tech__divider {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.eco-tech__divider-line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--color-border),
+    transparent
+  );
+}
+
+.eco-tech__divider-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-text-primary);
+  border-radius: 50%;
+  color: var(--color-accent);
+}
+
+.eco-tech__right {
+  text-align: center;
+}
+
+.eco-tech__description {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Stats */
+.eco-tech__stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+}
+
+.eco-stat {
+  text-align: center;
+}
+
+.eco-stat__value {
+  font-size: clamp(var(--text-5xl), 8vw, var(--text-6xl));
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+  line-height: 1;
+}
+
+.eco-stat__label {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.eco-stat__description {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .eco-tech__grid {
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--space-8);
+  }
+  
+  .eco-tech__left {
+    text-align: left;
+  }
+  
+  .eco-tech__divider {
+    display: flex;
+    height: 200px;
+  }
+  
+  .eco-tech__right {
+    text-align: left;
+  }
+  
+  .eco-tech__description {
+    margin: 0;
+  }
+  
+  .eco-tech__stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-16);
+  }
+  
+  .eco-stat {
+    text-align: left;
+  }
+  
+  .eco-stat__description {
+    margin: 0;
+  }
+}

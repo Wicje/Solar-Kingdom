@@ -1,0 +1,142 @@
+/* Solar Solutions Section Styles */
+
+.solar-solutions {
+  position: relative;
+  padding: var(--space-24) 0;
+  overflow: hidden;
+}
+
+/* Background */
+.solar-solutions__background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.solar-solutions__background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.solar-solutions__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(245, 240, 232, 0.85) 0%,
+    rgba(245, 240, 232, 0.7) 50%,
+    rgba(245, 240, 232, 0.85) 100%
+  );
+}
+
+/* Content */
+.solar-solutions__content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+.solar-solutions__header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.solar-solutions__title {
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.solar-solutions__subtitle {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid */
+.solar-solutions__grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-6);
+}
+
+/* Solution Card */
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  padding: var(--space-6);
+  background: rgba(250, 248, 244, 0.95);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-base);
+}
+
+.solution-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-accent);
+}
+
+.solution-card__title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+  line-height: 1.3;
+}
+
+.solution-card__description {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.solution-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+  padding: var(--space-3) var(--space-5);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: all var(--transition-fast);
+  align-self: flex-start;
+}
+
+.solution-card__cta:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: white;
+}
+
+.solution-card__cta svg {
+  transition: transform var(--transition-fast);
+}
+
+.solution-card__cta:hover svg {
+  transform: translateX(4px);
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+  .solar-solutions__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .solar-solutions__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
